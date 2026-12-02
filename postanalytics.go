@@ -10,7 +10,7 @@ import (
 	"time"
 )
 
-const Version = "0.1.1"
+const Version = "0.1.2"
 
 type Client struct { apiKey string; host string; http *http.Client }
 type Event struct { Event string `json:"event"`; DistinctID string `json:"distinct_id"`; Properties map[string]any `json:"properties,omitempty"` }

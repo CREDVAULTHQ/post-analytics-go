@@ -1,23 +1,26 @@
 CREDVAULT POST ANALYTICS SDK LICENSE
-Version 1.0 — 1 December 2026
+Version 1.1 — 3 December 2026
 
 Copyright (c) 2026 CredVault. All rights reserved.
 
 This license applies only to the CredVault Post Analytics SDK package that includes this file (the “SDK”). It does not license the Post hosted service, APIs, documentation, or any third-party component.
 
 1. Permission to use
-CredVault grants you a non-exclusive, worldwide, royalty-free, non-transferable license to download, install, run, copy, and modify the SDK as reasonably necessary to develop, build, test, and operate your applications that integrate with the Post Analytics service. You may distribute the SDK only as incorporated into your application or as a dependency needed to build that application. You may not sell, sublicense, or distribute the SDK as a standalone product or package, or remove its copyright and license notices.
+CredVault grants you a non-exclusive, worldwide, royalty-free, non-transferable license to download, install, run, copy, and modify the SDK as reasonably necessary to develop, build, test, and operate your applications that integrate with the Post Analytics service. You may include and distribute the SDK as a dependency of your application and as incorporated into your application, provided you retain this license and applicable copyright notices.
 
-2. Ownership and third-party materials
-CredVault and its licensors retain all rights in the SDK except for the limited permission in section 1. Third-party materials included in a package remain subject to their own license notices and terms; this license does not replace those terms.
+2. Official SDK package distribution
+CredVault and distributors authorized by CredVault may publish and distribute the SDK as a standalone source or binary package through CredVault-controlled or authorized source repositories, package registries, package managers, release archives, and build systems. Registry operators, mirrors, and caches may store, index, and serve those official package copies only to support that distribution. This permission does not grant recipients a right to republish, sell, sublicense, or distribute the SDK as a standalone product or package, or to imply that a modified SDK is an official CredVault release.
 
-3. Service access
+3. Ownership and third-party materials
+CredVault and its licensors retain all rights in the SDK except for the limited permissions in sections 1 and 2. Third-party materials included in a package remain subject to their own license notices and terms; this license does not replace those terms.
+
+4. Service access
 This license does not grant an account, API access, or any right to use the Post hosted service. Those are governed by the applicable Post service terms and account plan.
 
-4. Ending the license
+5. Ending the license
 The license ends if you materially breach it and do not correct the breach within 30 days after receiving written notice from CredVault. When it ends, stop using the SDK and remove standalone copies, except copies retained in application releases already distributed under section 1.
 
-5. Disclaimer
+6. Disclaimer
 The SDK is provided “as is” and “as available,” without warranties, to the maximum extent permitted by applicable law. Nothing in this license excludes a warranty or liability that cannot legally be excluded.
 
 For questions about these terms, contact support@credvault.net.

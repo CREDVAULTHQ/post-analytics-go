@@ -5,7 +5,7 @@ CredVault Post Analytics is a hosted analytics service for developers and busine
 ## Install
 
 ```sh
-go get github.com/credvaulthq/post-analytics-go@v0.1.1
+go get github.com/credvaulthq/post-analytics-go@v0.1.2
 ```
 
 ## Send an event
